@@ -169,7 +169,7 @@ int main(){
 
             while(1){
                 if(resposta == 's' || resposta == 'S'){
-                    getchar(); //--> correção de erro. Antes, se você digitava "s" pra fazer outra operação, ele já mostrava a mensagem falando que a sua opção é inválida.
+                    getchar(); //--> correção de erro. Antes, se você digitava "s" pra fazer outra operação, ele já mostrava a mensagem falando que a sua opção era inválida.
                     opcao = menu();
                     break;
                 }
